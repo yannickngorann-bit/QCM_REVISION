@@ -1,0 +1,11 @@
+node_modules/
+.env
+.DS_Store
+dist/
+*.log
+.vscode/
+*.sql
+create_admin.js
+add_informatique_category.js
+migrate_devoirs.js
+add_devoirs_table.sql
